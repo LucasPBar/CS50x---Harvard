@@ -1,0 +1,13 @@
+TIME TAKEN
+
+For on unsorted list:
+
+Sort1 - 6,244s
+Sort2 - 1,161s (Merge Sort)
+Sort3 - 2,983s
+
+For o sorted list:
+
+Sort1 - 1,185s (bubblee sort)
+Sort2 - 1,211s (merge sort)
+Sort3 - 2.922s (selection sort)
